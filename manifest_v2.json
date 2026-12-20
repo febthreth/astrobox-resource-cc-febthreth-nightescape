@@ -1,0 +1,35 @@
+{
+  "item": {
+    "id": "cc.febthreth.nightescape",
+    "restype": "quick_app",
+    "name": "《腕上密室：3D夜逃》",
+    "description": "专为小米手环窄屏打造的第一人称伪3D悬疑密室逃脱。玩家在多视角房间中搜索线索、辨别真假热点、合成道具、拼词与输入密码，同时躲避逐步逼近的鬼影，限时打开密室逃生。共 7 个高细节关卡，清新月雾青/灰蓝+暖黄烛光+暗红警示配色，轻量省电、离线可玩。",
+    "preview": [
+      "media/屏幕截图 2026-12-20 144813.png",
+      "media/屏幕截图 2026-12-20 144853.png",
+      "media/屏幕截图 2026-12-20 144945.png"
+    ],
+    "icon": "media/腕上密室-应用图标.png",
+    "cover": "media/腕上密室-宣传图-3比2.png",
+    "author": [
+      {
+        "name": "qw1314",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.1.0",
+      "file_name": "downloads/腕上密室-方屏款.rpk",
+      "versionCode": 4
+    },
+    "xmb10p": {
+      "version": "1.1.0",
+      "file_name": "downloads/腕上密室-方屏款.rpk",
+      "versionCode": 4
+    }
+  },
+  "ext": {}
+}
